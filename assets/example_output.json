@@ -1,0 +1,7 @@
+{
+  "Full Name": "Jane Doe",
+  "Email": "jane@example.com",
+  "Phone Number": "+1 555 123 4567",
+  "Education": ["B.Sc. Computer Science, MIT, 2020"],
+  "Qualifications": ["Python", "AWS Certified Developer", "3 years backend experience"]
+}
